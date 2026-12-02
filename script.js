@@ -18,7 +18,7 @@ const winningCombinations = [
     [2, 4, 6]
 ];
 
-// Handle a player's move
+// Handles a player's move
 function handleClick(event) {
     const cell = event.target;
     const index = Array.from(cells).indexOf(cell);
